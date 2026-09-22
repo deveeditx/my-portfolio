@@ -1,25 +1,25 @@
 export const config = {
     developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        name: "DEVSHARMA",
+        fullName: "Dev Sharma",
+        title: "UNIVERSAL DEV & Full-Stack Developer",
+        description: "UNIVERSAL DEV & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
     },
     social: {
-        github: "red1-for-hek",
-        email: "redoyanul1234@gmail.com",
-        location: "Bangladesh"
+        github: "deveeditx",
+        email: "deveeditx@gmail.com",
+        location: "India"
     },
     about: {
         title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Bangladesh. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
+        description: "Hey! I'm Dev Sharma I'm a developer who loves creating things that look good, feel smooth, and actually make an impact. I enjoy web development, creative design, 3D experiences, and experimenting with new ideas.I'm always learning, building, and pushing myself to make the next project better than the last. 🚀"
     },
     experiences: [
         {
             position: "Learning Something New",
             company: "Self-Development",
-            period: "2025 - Present",
-            location: "Bangladesh",
+            period: "2026 - Present",
+            location: "India",
             description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
             responsibilities: [
                 "Researching cutting-edge AI and ML technologies",
@@ -30,13 +30,13 @@ export const config = {
             technologies: ["Research", "Innovation", "Open Source", "New Tech"]
         },
         {
-            position: "AI Engineer",
+            position: "UNIVERSAL DEVELOPER (KNOW ALL DEVELOPING SYSTEM)",
             company: "Freelance & Projects",
-            period: "2025",
-            location: "Bangladesh",
+            period: "2026",
+            location: "Indi",
             description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
             responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
+                "Universal Developer — I build and develop everything from websites to apps, games, and beyond." ,
                 "Developing machine learning models with TensorFlow and PyTorch",
                 "Working with LLMs and transformer architectures",
                 "Creating autonomous AI systems and automation tools"
@@ -46,8 +46,8 @@ export const config = {
         {
             position: "Full-Stack Developer",
             company: "Freelance & Projects",
-            period: "2024",
-            location: "Bangladesh",
+            period: "2025",
+            location: "India",
             description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
             responsibilities: [
                 "Developing full-stack web applications using React and Node.js",
@@ -60,8 +60,8 @@ export const config = {
         {
             position: "Python Developer",
             company: "Self-Taught & Projects",
-            period: "2023",
-            location: "Bangladesh",
+            period: "2024",
+            location: "India",
             description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
             responsibilities: [
                 "Learning Python programming and core concepts",
@@ -75,7 +75,7 @@ export const config = {
             position: "Graphic Designer",
             company: "Freelance",
             period: "2022",
-            location: "Bangladesh",
+            location: "India",
             description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
             responsibilities: [
                 "Designing logos and brand identity materials",
@@ -89,7 +89,7 @@ export const config = {
             position: "Microsoft Office",
             company: "Begin Learning",
             period: "2021",
-            location: "Bangladesh",
+            location: "India",
             description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
             responsibilities: [
                 "Learning Microsoft Word, Excel, and PowerPoint",
@@ -107,7 +107,7 @@ export const config = {
             category: "AI / LLM",
             technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
             image: "/images/Drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali.",
+            description: "India's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali.",
             link: "https://huggingface.co/red1-for-hek/drishti-ilm-x1"
         },
         {
@@ -166,17 +166,17 @@ export const config = {
         }
     ],
     contact: {
-        email: "redoyanul1234@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        email: "deveeditx@gmail.com",
+        github: "#",
+        linkedin: "https://in.linkedin.com/in/dev-sharma-8160a3392",
+        twitter: "#",
+        facebook: "#",
+        instagram: "https://www.instagram.com/deveeditx_4u/"
     },
     skills: {
         develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
+            title: "UNIVERSAL DEVELOPER",
+            description: "Universal Developer — I build and develop everything from websites to apps, games, and beyond.",
             details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
             tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
         },
