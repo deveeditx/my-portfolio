@@ -171,7 +171,7 @@ export const config = {
         linkedin: "https://in.linkedin.com/in/dev-sharma-8160a3392",
         twitter: "#",
         facebook: "#",
-        instagram: "https://www.instagram.com/deveeditx_4u/"
+        instagram: "#"
     },
     skills: {
         develop: {
