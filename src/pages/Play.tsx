@@ -63,7 +63,7 @@ Contact and links:
 - GitHub: https://github.com/deveeditx
 - LinkedIn: https://in.linkedin.com/in/dev-sharma-8160a3392
 - X: #
-- Instagram: https://www.instagram.com/deveeditx_4u/
+- Instagram: #
 - Email: deveeditx@gmail.com
 
 Conversation rules:
